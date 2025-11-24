@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITANIUM Private — Bank Website</title>
+
+    <!-- IMPORT POLICE APTOS -->
+    <link href="https://fonts.cdnfonts.com/css/aptos" rel="stylesheet">
+
+    <style>
+        :root{
+            --bleu:#071739;
+            --blanc:#ffffff;
+            --argent:#9C9C9C;  /* Remplace le jaune */
+        }
+
+        body{
+            margin:0;
+            font-family:"Aptos", sans-serif;
+            background:#f4f6ff;
+            color:#222;
+        }
+
+        /* HEADER */
+        header{
+            background:var(--bleu);
+            color:white;
+            padding:15px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:10;
+        }
+
+        .logo{
+            font-size:25px;
+            font-weight:bold;
+            font-family:"Aptos", sans-serif;
+        }
+        .logo span{ color:var(--argent); }
+
+        nav a{
+            margin-left:25px;
+            text-decoration:none;
+            color:white;
+            font-family:"Aptos", sans-serif;
+        }
+
+        /* SECTIONS */
+        .section{
+            display:none;
+            padding-top:100px;
+            min-height:100vh;
+            font-family:"Aptos", sans-serif;
+        }
+        #home{ display:block; }
+
+        /* HERO */
+        .hero{
+            height:100vh;
+            background:linear-gradient(rgba(7,23,57,0.7), rgba(7,23,57,0.7)),
+            url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format') center/cover no-repeat;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+            font-family:"Aptos", sans-serif;
+        }
+        .hero h1{ font-size:48px; font-family:"Aptos", sans-serif; }
+        .hero span{ color:var(--argent); }
+
+        .btn{
+            background:var(--argent);
+            padding:12px 25px;
+            border-radius:5px;
+            color:black;
+            text-decoration:none;
+            display:inline-block;
+            font-weight:bold;
+            margin-top:20px;
+            cursor:pointer;
+            font-family:"Aptos", sans-serif;
+        }
+
+        /* SERVICES */
+        #services .card{
+            width:300px;
+            padding:25px;
+            background:white;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+            border-top:5px solid var(--argent);
+            margin:20px;
+            border-radius:8px;
+            font-family:"Aptos", sans-serif;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            font-family:"Aptos", sans-serif;
+        }
+
+        /* LOGIN */
+        #login .box{
+            width:350px;
+            margin:auto;
+            background:white;
+            padding:40px;
+            border-radius:10px;
+            box-shadow:0 4px 25px rgba(0,0,0,0.15);
+            border-top:5px solid var(--argent);
+            font-family:"Aptos", sans-serif;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin-top:15px;
+            border-radius:5px;
+            border:1px solid #aaa;
+            font-family:"Aptos", sans-serif;
+        }
+
+        /* DASHBOARD */
+        #dashboard .card{
+            background:white;
+            padding:25px;
+            margin:20px auto;
+            width:80%;
+            border-radius:10px;
+            box-shadow:0 4px 20px rgba(0,0,0,0.1);
+            border-left:6px solid var(--argent);
+            font-family:"Aptos", sans-serif;
+        }
+
+        #dashboard h2{
+            color:var(--bleu);
+            font-family:"Aptos", sans-serif;
+        }
+
+        footer{
+            background:var(--bleu);
+            color:white;
+            padding:20px;
+            text-align:center;
+            margin-top:40px;
+            font-family:"Aptos", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TITANIUM <span>Private</span></div>
+    <nav>
+        <a href="#" onclick="showSection('home')">Accueil</a>
+        <a href="#" onclick="showSection('services')">Services</a>
+        <a href="#" onclick="showSection('login')">Connexion</a>
+        <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+    </nav>
+</header>
+
+<!-- ACCUEIL -->
+<section id="home" class="section">
+    <div class="hero">
+        <div>
+            <h1>Bienvenue chez <span>TITANIUM Private</span></h1>
+            <h2>STRENGHT IN WEALTH</h2>
+            <a class="btn" onclick="showSection('login')">Se connecter</a>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+    <h2 style="text-align:center; color:var(--bleu);">Nos services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Gestion </h2>
+          <ul>       
+          <li>Optimisation de portefeuille et de patrimoine</li>
+        </div>
+        <div class="card">
+       
+            <h2>Prêts</h2>
+             <ul>       
+          <li>Prêts de montants très élevés
+        </div>
+        <div class="card">
+            <h2>Assistance financière</h2>
+          <ul>
+            <li> Conseils pour vos investissements<li>
+            <p>Assistance 24/7, par votre Conseiller financier</p>
+        </div>
+    </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="section">
+    <div class="box">
+        <h2 style="color:var(--bleu); text-align:center;">Connexion</h2>
+        <input type="text" id="user" placeholder="Identifiant" required>
+        <input type="password" id="pass" placeholder="Mot de passe" required>
+        <button class="btn" style="width:100%;" onclick="login()">Se connecter</button>
+    </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section">
+    <div class="card">
+        <h2>Bienvenue, Client Bernard</h2>
+        <p>Voici votre espace personnel TITANIUM Private.</p>
+    </div>
+
+    <div class="card">
+        <h3>💳 Solde actuel</h3>
+        <p><strong>25009670,23 €</strong></p>
+    </div>
+
+    <div class="card">
+        <h3>📈 Portefeuille</h3>
+        <p>Progression : <strong>+4.8%</strong> ce mois</p>
+    </div>
+
+    <div class="card">
+        <h3>📝 Dernières opérations</h3>
+        <ul>
+            <li>Virement : +12000 €</li>
+            <li>Paiement CB : -890 €</li>
+            <li>Investissement : -50000 €</li>
+        </ul>
+    </div>
+
+    <button class="btn" onclick="showSection('home')">Déconnexion</button>
+</section>
+
+<footer>
+    © 2025 TITANIUM Private — Tous droits réservés
+</footer>
+
+<script>
+function showSection(id){
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+}
+
+function login(){
+    const user = document.getElementById("user").value;
+    const pass = document.getElementById("pass").value;
+
+    if(user.trim() !== "" && pass.trim() !== ""){
+        showSection("dashboard");
+    } else {
+        alert("Veuillez entrer vos identifiants.");
+    }
+}
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
